@@ -1,8 +1,5 @@
 
-<div align="center">
-  
-  Bazaarly
-
+# 🛒 Bazaarly
 <div align="center">
 
 ![Status](https://img.shields.io/badge/status-MVP%20in%20progress-brightgreen)
@@ -29,8 +26,8 @@ Online shopping in Pakistan is growing fast, but the buying experience is still 
 
 <div align="center">
 
-<img src="platform-1.png" alt="platform visuals" width="48%">
-<img src="platform-2.png" alt="platform visuals" width="48%">
+<img src="platform-1.png" width="48%">
+<img src="platform-2.png" width="48%">
 
 </div>
 
