@@ -142,6 +142,8 @@ celerybeat.pid
 # Environments
 .env
 .envrc
+.env.local
+.env.*.local
 .venv
 env/
 venv/
@@ -195,6 +197,16 @@ cython_debug/
 
 # Ruff stuff:
 .ruff_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
 # PyPI configuration file
 .pypirc
