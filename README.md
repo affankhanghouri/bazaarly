@@ -20,14 +20,16 @@ It helps users compare prices across online stores, discover better deals, track
 
 ---
 
+
+<img src="platform-1.png" width="48%">
+<img src="platform-2.png" width="48%">
+
 ## The Problem
 
 Online shopping in Pakistan is growing fast, but the buying experience is still messy.
 
 <div align="center">
 
-<img src="platform-1.png" width="48%">
-<img src="platform-2.png" width="48%">
 
 </div>
 
